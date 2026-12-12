@@ -1,0 +1,1001 @@
+ticket_id,text,category,priority
+T00001,"I can't log in to my account, it says something went wrong",login_access,medium
+T00002,"thanks. production is down - I can't log in to my account, it says error code 401 hello,",login_access,high
+T00003,"hello, sso login redirects back to the login page please help.",login_access,medium
+T00004,"hi team, critical - delivery is delayed for order #80284 kindly check.",delivery,high
+T00005,"please help. page shows blank screen after the latest update hi team,",technical_issue,low
+T00006,immediately - how do I downgrade my plan to the basic tier,account_management,high
+T00007,how do I change my billing address on the invoice,billing,medium
+T00008,production is down - password reset link is not working today morning please help.,login_access,high
+T00009,how can I add a new user to my team account kindly check.,account_management,low
+T00010,asap - how do I change my billing address on the invoice thanks.,billing,high
+T00011,received a damaged product in order #99166 kindly check.,delivery,low
+T00012,"hello, export to excel is not working, error code 401 kindly check.",technical_issue,low
+T00013,"kindly check. wrong item delivered, I ordered something else hi team,",delivery,medium
+T00014,"hi team, API returns timeout error for #41571 hi team,",technical_issue,low
+T00015,kindly check. production is down - courier did not come for pickup for the last 3 days thanks.,delivery,high
+T00016,"thanks. my card was declined while upgrading the plan hi team,",technical_issue,medium
+T00017,"please help. urgent - tracking shows delivered but I did not receive the package hi team,",delivery,high
+T00018,"thanks. how can I add a new user to my taem account hello,",account_management,low
+T00019,"hi team, OTP is expired every time I try to login hello,",login_access,medium
+T00020,"hi team, production is down - export to excel is not working, error code 401 hi team,",technical_issue,high
+T00021,"hello, payment failed but money was deibted from my bank again thanks.",billing,low
+T00022,"kindly check. urgent - export to excel is not working, session expired",technical_issue,high
+T00023,"hi taem, I can't log in to my account, it says session expired hello,",login_access,medium
+T00024,kindly check. tracking shows delivered but I did not receive the package kindly check.,delivery,medium
+T00025,thanks. dashboard is very slow and keeps loading again please help.,login_access,low
+T00026,"hi team, unable to sign in from the mobile app, error code 401 hello,",login_access,medium
+T00027,"please help. asap - page shows blank screen after the latest update hi team,",technical_issue,high
+T00028,"kindly check. immediately - invoice amount is wrong, please check bill #54942 thanks.",billing,high
+T00029,"hello, I can't log in to my account, it says session expired",login_access,medium
+T00030,please help. need to transfer account ownership to my manager kindly check.,account_management,low
+T00031,please help. urgent - API returns timeout error for #99399 kindly check.,technical_issue,high
+T00032,"hi team, can I change the delivery address for order #33206 hello,",delivery,medium
+T00033,"thanks. invoice amount is wrong, please check blil #60140 hello,",billing,medium
+T00034,"hi team, need a refund for order #62227 please help.",billing,medium
+T00035,"please help. delivery is delayed for oredr #33405 hi team,",delivery,low
+T00036,"hi team, critical - wrong item delivered, I ordered something else kindly check.",delivery,high
+T00037,"hi team, invoice amount is wrong, please check bill #91678",billing,medium
+T00038,"thanks. export to excel is not working, something went wrong",technical_issue,medium
+T00039,kindly check. need to transfer account ownership to my manager kindly check.,account_management,low
+T00040,production is down - how do I change my billing address on the invoice,billing,high
+T00041,thanks. asap - my card was declined while upgrading the plan kindly check.,billing,high
+T00042,"hello, how do I downgrade my plan to the basic tier",account_management,medium
+T00043,"kindly check. sso login redirects back to the login page for the last 3 days hello,",login_access,medium
+T00044,"hello, how do I downgrade my plan to the basic tier",account_management,low
+T00045,API returns timeout error for #45992 please help.,technical_issue,medium
+T00046,"hi team, password reset link is not working for the last 3 days thanks.",login_access,medium
+T00047,"hi team, extra GST added on my last bill #85456 please help.",billing,medium
+T00048,"hi team, need to transfer account ownership to my manager thanks.",account_management,low
+T00049,"extra GST added on my last ibll #61645 hi team,",billing,low
+T00050,"thanks. export to excel is not working, something went wrong please help.",technical_issue,low
+T00051,"urgent - two factor code never arrives on my phone hi team,",login_access,high
+T00052,"kindly check. urgent - extra GST added on my last bill #41266 hello,",billing,high
+T00053,please help. dashboard is very slow and keeps loading for the last 3 days kindly check.,technical_issue,low
+T00054,"hi team, I was charged twice for my subscription since yesterday kindly check.",billing,medium
+T00055,immediately - the app crashes when I open the reports page since yesterday thanks.,technical_issue,high
+T00056,can I change the delivery address for order #70931 kindly check.,delivery,low
+T00057,thanks. my account got locked atfer 6 wrong attempts please help.,login_access,medium
+T00058,"hi team, asap - getting error 500 when I upload a file hello,",technical_issue,high
+T00059,"hi team, my card was declined while upgrading the plan please help.",billing,medium
+T00060,kindly check. delivery is delayed for order #65771 please help.,delivery,medium
+T00061,"I was charged twice for my subscription toady morning hello,",billing,low
+T00062,"please help. asap - wrong item delivered, I ordered something else hi team,",delivery,high
+T00063,"thanks. I can't log in to my account, it says something went wrong hi team,",login_access,medium
+T00064,thanks. urgent - I want to delete my account permanently thank.s,account_management,high
+T00065,thanks. extra GST added on my last bill #25525 kindly check.,billing,medium
+T00066,"hi team, change the phone number linked to my account kindly check.",account_management,low
+T00067,"hello, invoice amount is wrong, please check bill #32782 hi team,",billing,medium
+T00068,please help. asap - password reset link is not working,login_access,high
+T00069,"hello, immediately - payment failed but money was debited frmo my bank since last week hi team,",billing,high
+T00070,please help. delivery is delayed for order #49857 kindly check.,delivery,medium
+T00071,"kindly check. production is down - how do I downgrade my plan to the basic tier hi team,",account_management,high
+T00072,"please help. page shows blank screen after the latest update hello,",technical_issue,medium
+T00073,"hello, two factor code never arrives on my phone again please help.",login_access,medium
+T00074,"hi team, please update my company name in the profile thanks.",delivery,medium
+T00075,please update the email address on my profile thanks.,account_management,low
+T00076,"hello, export to excel is not working, session xepired",technical_issue,medium
+T00077,please help. two factor code never arrives on my phone kindly check.,login_access,medium
+T00078,kindly check. production is down - how can I add a new user to my team account,account_management,high
+T00079,please help. API returns timeout error for #10336 kindly check.,technical_issue,medium
+T00080,thanks. need to transfer account ownership to my manager thanks.,account_management,medium
+T00081,thanks. how do I change my billing address on the invoice,billing,medium
+T00082,"thanks. payment failed but money was debited from my bank for the last 3 days hi team,",billing,high
+T00083,payment failed but money was debited from my bank since yesterday thanks.,billing,high
+T00084,"hello, urgent - received a damaged product in order #80912",delivery,high
+T00085,"hi team, my card was declined while upgrading the plan thanks.",billing,low
+T00086,kindly check. critical - my account got locked after 6 wrong attempts,login_access,high
+T00087,"hello, unable to sign in from the mobile app, session expired hello,",login_access,medium
+T00088,please help. sso login redirects back to the login page today morning kindly check.,login_access,low
+T00089,kindly check. critical - please update my company name in the profile please help.,account_management,high
+T00090,"the app crashes when I open the reports page today morning hi team,",technical_issue,high
+T00091,kindly check. API returns timeout error for #38705 please help.,technical_issue,low
+T00092,"hi team, my card was declined while upgrading the plan kindly check.",billing,medium
+T00093,please help. sync between mobile and web is broken for the last 3 days kindly check.,technical_issue,medium
+T00094,"hi team, please update my company name in the profile hello,",account_management,low
+T00095,"hi team, please update my company name in the profile thanks.",account_management,medium
+T00096,please help. production is down - please update my company name in the profile kindly check.,account_management,high
+T00097,please help. urgent - how do I downgrade my plan to the basic tier thanks.,account_management,high
+T00098,"hello, payment failed but money was debited from my bank today morning thanks.",billing,high
+T00099,"hello, received a damaged product in order #38477 please help.",delivery,medium
+T00100,"thanks. the app crashes when I open the reports page today morning hi team,",technical_issue,high
+T00101,"hello, my order #26505 has not been delivered today morning hi team,",delivery,medium
+T00102,"hello, invoice amount is wrong, please check bill #46342 hello,",billing,low
+T00103,"hello, password reset link is not worknig today morning please help.",login_access,medium
+T00104,"kindly check. please update my company name in the profile hi team,",account_management,medium
+T00105,"hi team, export to excel is not working, invalid credentials thanks.",technical_issue,medium
+T00106,kindly check. page shows blank screen after the latest update kindly check.,technical_issue,medium
+T00107,"kindly check. export to excel is not working, session expired",technical_issue,medium
+T00108,please help. I want to delete my account permanently,account_management,medium
+T00109,"hello, immediately - please update the email address on my profile kindly check.",account_management,high
+T00110,kindly check. two factor code never arrives on my phone please help.,login_access,medium
+T00111,"kindly check. how can I add a new user to my team account hello,",account_management,medium
+T00112,"please help. immediateyl - wrong item delivered, I ordered something else please help.",delivery,medium
+T00113,"please help. I can't log in to my account, it says error code 401 please help.",login_access,low
+T00114,"critical - I can't log in to my account, it says error code 401 thanks.",login_access,high
+T00115,dashboard is very slow and keeps loading today morning kindly check.,technical_issue,medium
+T00116,"hello, need to transfer account ownership to my manager please help.",account_management,low
+T00117,how can I add a new user to my team account lpease help.,account_management,low
+T00118,sso login redirects back to the login page since last week thanks.,login_access,medium
+T00119,"hi team, extra GST added on my last bill #21551 hello,",billing,medium
+T00120,kindly check. urgent - sync between mobile and web is broken for the last 3 days kindly check.,technical_issue,high
+T00121,"asap - need a refund for order #35586 hi team,",billing,high
+T00122,thanks. received a damaged product in order #29786 thanks.,delivery,low
+T00123,"please help. immediately - page shows blank screen after the latest update hi team,",technical_issue,high
+T00124,"kindly check. unable to sign in from the mobile app, session expired",login_access,medium
+T00125,"hi team, please update the email address on my profile hello,",account_management,medium
+T00126,please help. tracking shows delivered but I did not receive the package,delivery,low
+T00127,my account got locked after 6 wrong attempts kindly check.,login_access,medium
+T00128,"hi team, invoice amount is wrong, please check bill #26901 please help.",billing,medium
+T00129,please help. my crad was declined while upgrading the plan please help.,billing,low
+T00130,kindly check. need a refund for order #23256,billing,medium
+T00131,"kindly check. tracking shows delivered but I did not receive the package hello,",delivery,medium
+T00132,please help. payment failed but money was debited from my bank thanks.,billing,high
+T00133,"hello, received a damaged product in order #75916 hello,",delivery,medium
+T00134,"please help. please update my company name in the profile hi team,",account_management,low
+T00135,"hi team, extra GST added on my last blil #69130 thanks.",billing,medium
+T00136,"hello, dashboard is very slow and keeps loadign today morning hello,",technical_issue,low
+T00137,kindly check. asap - change the phone number linked to my account,account_management,high
+T00138,kindly check. dashboard is very slow and ekeps loading since yesterday thanks.,technical_issue,medium
+T00139,"hello, invoice amount is wrong, please check bill #41531",billing,medium
+T00140,"please help. wrong item delivered, I ordered something else please help.",delivery,medium
+T00141,please help. production is down - my card was declined while upgrading the plan,billing,high
+T00142,"hi team, asap - how do I downgrade my plan to the basic tier hello,",account_management,high
+T00143,please help. asap - page shows blank screen after the latest update please help.,technical_issue,high
+T00144,thanks. getting error 500 when I upload a file please help.,technical_issue,high
+T00145,"hello, I want to delete my account permanently kindly check.",account_management,low
+T00146,please help. getting error 500 whne I upload a file thanks.,technical_issue,high
+T00147,ysnc between mobile and web is broken since yesterday,technical_issue,low
+T00148,thanks. please updtae the email address on my profile kindly check.,account_management,medium
+T00149,"please help. unable to sign in from the mobile app, error code 401 hello,",login_access,medium
+T00150,please help. production is down - received a damaged product in order #68493,delivery,high
+T00151,password reset link is not working again please help.,login_access,low
+T00152,"hi team, getting error 500 when I upload a file hello,",technical_issue,high
+T00153,"kindly check. please update the email address on my profile hello,",account_management,low
+T00154,"need to transfer account ownership to my manager hi team,",account_management,low
+T00155,"hi team, can I change the delivery address for order #75911 hi team,",delivery,medium
+T00156,"kindly check. invoice amount is wrong, please check bill #35729 please help.",billing,medium
+T00157,"hi team, urgent - how do I change my billing address on the invoice hi team,",billing,high
+T00158,thanks. sync between mobile and web is broken since last week,technical_issue,medium
+T00159,"hello, extra GST added on my last bill #19564 thanks.",billing,medium
+T00160,"kindly check. immediately - invoice amount is wrong, please check bill #62260 kindly check.",billing,high
+T00161,"thanks. export to excel is not working, error code 401 kindly check.",technical_issue,low
+T00162,thanks. page shows blank screen after the latest update thanks.,technical_issue,medium
+T00163,"hi team, need to transfer account ownership to my manager please help.",account_management,medium
+T00164,I want to delete my account permanently please help.,account_management,low
+T00165,"thanks. wrong item delivered, I ordered something else kindly check.",delivery,low
+T00166,"please help. password reset link is not working agani hello,",login_access,medium
+T00167,"kindly check. my card was declined while upgrading the plan hello,",billing,medium
+T00168,kindly check. can I change the delivery address for order #76494 thanks.,delivery,medium
+T00169,please help. critical - getting error 500 when I upload a file,technical_issue,high
+T00170,tracking shows delivered but I did not receive the package kindly check.,delivery,medium
+T00171,"hello, I was charged twice for my subscription for the last 3 days thanks.",billing,medium
+T00172,immediately - please update my company name in the profile thanks.,account_management,high
+T00173,payment failed but money was debited from my bank since last week,billing,high
+T00174,please help. received a damaged product in order #83149 please help.,delivery,medium
+T00175,thanks. I want to delete my account permanently thanks.,account_management,medium
+T00176,the app crashes when I open the reports page please help.,technical_issue,high
+T00177,"hello, delivery is delayde for order #90698 hello,",delivery,medium
+T00178,"hello, sync between mobile and web is broken since yesterday thanks.",technical_issue,low
+T00179,urgent - extra GST added on my last bill #94659 kindly check.,billing,high
+T00180,"hello, password reset link is not working for the last 3 days",login_access,low
+T00181,kindly check. my account got locked after 5 wrong attempts kindly check.,login_access,low
+T00182,I want to delete my account permanently please help.,account_management,low
+T00183,"hi team, page shows blank screen after the latest update thanks.",technical_issue,medium
+T00184,please help. dashboard is very slow and keeps loading today morning please help.,account_management,low
+T00185,kindly check. I was charged twice for my subscription again,billing,medium
+T00186,please help. production is down - getting error 500 when I upload a file thanks.,technical_issue,high
+T00187,courier did not come for pickup for the last 3 days please help.,delivery,medium
+T00188,"tracking shows delivered but I did not receive the package hello,",delivery,medium
+T00189,"kindly check. please update my company name in the profile hi team,",account_management,low
+T00190,lpease help. critical - two factor code never arrives on my phone since yesterday,login_access,high
+T00191,please update the email address on my profile,account_management,low
+T00192,"kindly check. please update my company name in the profile hello,",account_management,low
+T00193,please help. received a damaged product in order #10455 thanks.,delivery,medium
+T00194,"hi team, urgent - need a refund for order #46129",billing,high
+T00195,production is down - password reset link is not working since yesterday,login_access,high
+T00196,"hello, immediately - two factor code never arrives on my phone for the last 3 days",login_access,high
+T00197,"hi team, dashboard is very slow and keeps loading for the last 3 days kindly check.",technical_issue,low
+T00198,kindly check. need to transfer account ownership to my manager please help.,account_management,low
+T00199,"hello, extra GST added on my last bill #49418 thanks.",billing,medium
+T00200,"thanks. urgent - wrong item delivered, I ordered something else please hlep.",delivery,high
+T00201,"kindly check. how do I downgrade my plan to the basic tier hello,",account_management,medium
+T00202,password reset link is not working kindly check.,login_access,medium
+T00203,please help. API returns timeout error for #79946 please help.,technical_issue,low
+T00204,"kindly check. please update my company name in the profile hello,",account_management,low
+T00205,"thanks. wrong item delivered, I ordered something else kindly check.",delivery,medium
+T00206,"hello, immediately - getting error 500 when I upload a file hello,",technical_issue,high
+T00207,"can I change the delivery address for order #19742 hi team,",delivery,medium
+T00208,"hi team, I was charged twice for my subscription since yesterday kindly check.",billing,low
+T00209,kindly check. immediately - please update the email address on my profile please hel.p,account_management,high
+T00210,please help. production is down - I was charged twice for my subscription since last week please help.,billing,high
+T00211,"hi team, export to excel is not working, session expired",delivery,medium
+T00212,critical - change the phone number linked to my account please help.,account_management,high
+T00213,"hi team, unable to sign in from the mobile app, invalid credentials hi team,",login_access,medium
+T00214,"hi team, critical - password reset link is not working since yesterday please help.",login_access,high
+T00215,"please help. how do I downgrade my plan to the basic tier hi team,",account_management,medium
+T00216,"thanks. wrong item delivered, I ordered something else thanks.",delivery,medium
+T00217,"hi team, my card was declined while upgrading the plan please hlep.",billing,low
+T00218,"hi team, I can't log in to my account, it says invalid credentials hello,",login_access,medium
+T00219,please help. production is down - plesae update the email address on my profile thanks.,account_management,high
+T00220,please help. immeditaely - tracking shows delivered but I did not receive the package thanks.,delivery,medium
+T00221,"thakns. my account got locked after 6 wrong attempts hi team,",login_access,medium
+T00222,"export to excel is not working, something went wrong hello,",technical_issue,medium
+T00223,thanks. getting error 500 when I upload a file pelase help.,technical_issue,high
+T00224,please help. tracking shows delivered but I did not receive the package,delivery,medium
+T00225,"hi team, dashboard is very slow and keeps loading thanks.",technical_issue,medium
+T00226,kindly check. courier did not come for pickup since last week kindly check.,delivery,medium
+T00227,"thanks. dashboard is very lsow and keeps loading since last week hi team,",technical_issue,medium
+T00228,can I change the delivery address for order #61266 kindly check.,delivery,medium
+T00229,"please update the email address on my profile hello,",account_management,low
+T00230,thank.s received a damaged product in order #67431 please help.,delivery,medium
+T00231,please help. asap - OTP is expired every time I try to login kindly check.,login_access,high
+T00232,"hello, production is down - how do I downgrade my plan to the basic tier thanks.",account_management,high
+T00233,"hello, production is down - need a refund for order #85674 please help.",billing,high
+T00234,thanks. sync between mobile and web is broken since last week kindly check.,technical_issue,low
+T00235,"hi team, immediately - page shows blank screen after the latest update hello,",technical_issue,high
+T00236,production is down - change the phone number linked to my account,account_management,high
+T00237,"kindly check. payment failed but money was debited from my bank for the last 3 days hi team,",billing,high
+T00238,thanks. how can I add a new user to my team account,account_management,low
+T00239,"hello, immediately - sso login redirects back to the login page today morning thanks.",login_access,high
+T00240,please help. need to transfer account ownership to my manager kindly check.,account_management,low
+T00241,"hi team, tracking shows delivered but I did not receive the package thanks.",delivery,low
+T00242,"hello, sso login redirects back to the login page for the last 3 days kindly check.",login_access,low
+T00243,please help. delivery is delayed for order #52421 please help.,delivery,low
+T00244,"hello, asap - password reset link is not working since yesterday hello,",login_access,high
+T00245,"thanks. change the phone number linked to my account hi team,",account_management,medium
+T00246,please help. can I change the delivery address for order #69597 kindly hceck.,delivery,low
+T00247,"hello, API returns timeout error for #38551 thanks.",technical_issue,low
+T00248,"hi team, critical - tracking shows delivered but I did not receive the package hi team,",delivery,high
+T00249,"please help. please update the email address on my profile hi team,",account_management,low
+T00250,"hi team, I was charged twice for my subscription",billing,medium
+T00251,thanks. how do I change my billing address on the invoice,billing,medium
+T00252,"hello, I can't log in to my account, it says something went wrong",login_access,medium
+T00253,"hello, unable to sign in from the mobile app, error code 401 thanks.",login_access,medium
+T00254,"please help. password reset link is not working since last week hello,",login_access,medium
+T00255,"hello, wrong item delivered, I ordered something else kindly check.",delivery,medium
+T00256,"hi team, production is down - sso login redirects back to the login page again kindly check.",account_management,high
+T00257,"hello, dashboard is very slow and keeps loading since last week thanks.",login_access,low
+T00258,my account got locked after 3 wrong attempts,login_access,medium
+T00259,"hello, asap - OTP is expired every time I try to login kindly check.",login_access,high
+T00260,"hi team, critical - my account got locked after 4 wrong attempts thanks.",login_access,high
+T00261,kindly check. immediately - I was charged twice for my subscription kindly check.,billing,high
+T00262,"hi team, invoice amount is wrong, please check bill #25473 please help.",billing,medium
+T00263,thanks. can I change the delivery address for order #76949 kindly check.,delivery,medium
+T00264,"hi team, can I change the delivery address for order #15772 hello,",delivery,medium
+T00265,"unable to sign in from the mobile app, session expired please help.",login_access,medium
+T00266,"thanks. can I change the delivery address for order #77603 hi team,",delivery,low
+T00267,please help. getting error 500 when I upload a file kindly check.,technical_issue,high
+T00268,"kindly check. payment failed but money was debited from my bank since last week helol,",account_management,high
+T00269,"hello, production is down - my account got locked after 6 wrong attempts thanks.",login_access,high
+T00270,kindly check. my card was declined while upgrading the plan thanks.,billing,medium
+T00271,"hi team, unable to sign in from the mobile app, invalid credentials kindly check.",login_access,medium
+T00272,"please help. invoice aomunt is wrong, please check bill #52762 hello,",billing,low
+T00273,kindly check. I was charged twice for my subscription again please help.,billing,medium
+T00274,API returns timeout error for #99922,technical_issue,medium
+T00275,"please help. immediately - I was chagred twice for my subscription today morning hello,",billing,high
+T00276,"hello, urgent - tracking shows delivered but I did not receive the package hello,",delivery,high
+T00277,"hello, critical - unable to sign in from the mobile app, something went wrong hi team,",login_access,high
+T00278,thanks. the app crashes when I open the reports page again,delivery,high
+T00279,"hello, invoice amount is wrong, please check bill #46681 hi team,",billing,medium
+T00280,"thanks. change the phone number linked to my account hello,",account_management,medium
+T00281,thanks. courier did not come for pickup again please help.,delivery,medium
+T00282,"please help. I was charged twice for my subscription since last week hi team,",billing,medium
+T00283,"production is down - tracking shows delivered but I did not receive the package hi team,",delivery,high
+T00284,immediately - courier did not come for pickup today morning,delivery,high
+T00285,"hlelo, page shows blank screen after the latest update thanks.",delivery,medium
+T00286,"please help. my account got locked after 5 wrong attemtps hi team,",login_access,low
+T00287,"hi team, courier did not come for pickup since yesterday please help.",delivery,medium
+T00288,kindly check. please update my company name in the profile,account_management,low
+T00289,urgent - courier did not come for pickup again kindly check.,delivery,high
+T00290,"hi team, proudction is down - my order #90134 has not been delivered since last week thanks.",delivery,medium
+T00291,please help. urgent - sso login redirects back to the login page again please help.,login_access,high
+T00292,thanks. two factor code never arrives on my phone thanks.,login_access,medium
+T00293,"hi team, can I hcange the delivery address for order #19661 please help.",delivery,medium
+T00294,kindly check. how can I add a new user to my team account thanks.,account_management,low
+T00295,thanks. asap - received a damaged product in order #53397,delivery,high
+T00296,kindly check. production is down - delivery is delayed for order #22571 thanks.,login_access,high
+T00297,"hi team, immediately - API returns timeout error for #13373 thanks.",technical_issue,high
+T00298,"thanks. change the phone number linked to my account hello,",account_management,low
+T00299,"kindly check. my account got locked after 5 wrong attempts hi etam,",login_access,medium
+T00300,thanks. received a damaged product in order #60738 kindly check.,delivery,low
+T00301,kindly check. payment failed but money was debited from my bank since yesterday kindly check.,billing,high
+T00302,"hello, sso login redirects back to the login page for the last 3 days hi team,",login_access,low
+T00303,thanks. extra GST added on my last bill #21406 kindly check.,billing,medium
+T00304,"kindly check. production is down - sso login redirects back to the login page since yesterday hi team,",login_access,high
+T00305,sso login redirects back to the login page since last week thanks.,login_access,medium
+T00306,"hi team, how can I add a new user to my team account",account_management,low
+T00307,"API returns timeout error for #74437 hi team,",technical_issue,medium
+T00308,"hello, please update my company name in the profile thanks.",account_management,medium
+T00309,kindly check. courier did not come for pickup isnce yesterday thanks.,delivery,medium
+T00310,"immediately - extra GST added on my last bill #69827 hello,",billing,high
+T00311,kindly check. received a damaged product in oredr #41711 thanks.,delivery,medium
+T00312,"hello, production is down - sync between mobile and web is broken today morning hello,",technical_issue,high
+T00313,"asap - sync between mobile and web is broken since last week hello,",account_management,high
+T00314,please help. courier did not come for pickup thanks.,delivery,medium
+T00315,kindly check. received a damaged product in order #83591 please help.,delivery,medium
+T00316,sync between mobile and web is broken today mroning please help.,technical_issue,low
+T00317,please help. received a damaged product in order #13336 please help.,delivery,medium
+T00318,thanks. can I change the delivery address for order #99957,delivery,medium
+T00319,tracking shows delivered but I did not receive the package kindly check.,delivery,medium
+T00320,please help. sync between mobile and web is broken for the last 3 days thanks.,technical_issue,medium
+T00321,"kindly check. export to excel is not working, invalid credentials hi team,",technical_issue,medium
+T00322,please help. asap - need to transfer account ownership to my manager thanks.,account_management,high
+T00323,"how can I add a new user to my team account hello,",account_management,low
+T00324,"hi team, extra GST added on my last bill #74169 hello,",billing,medium
+T00325,please help. change the phone number linked to my account ikndly check.,account_management,low
+T00326,"hello, getting error 500 when I upload a file hi team,",technical_issue,high
+T00327,"thanks. export to excel is not working, something went wrong please help.",technical_issue,medium
+T00328,kindly check. please update the meail address on my profile kindly check.,account_management,low
+T00329,"hi team, urgent - wrong item delivered, I ordered something else",delivery,high
+T00330,"delivery is delayed for order #36934 hi team,",delivery,medium
+T00331,"hi tea,m page shows blank screen after the latest update please help.",technical_issue,medium
+T00332,"thanks. production is down - API returns timeout error for #48712 hello,",technical_issue,high
+T00333,I was charged twice for my subscription thanks.,billing,low
+T00334,"hi team, my account got locked after 5 wrong attempts hello,",login_access,low
+T00335,"export to excel is not worikng, invalid credentials",technical_issue,low
+T00336,thanks. my account got locked after 3 wrong attempts please help.,login_access,medium
+T00337,"hello, how do I downgrade my plan to the basic tier hi team,",account_management,low
+T00338,"how can I add a new user to my team account hello,",account_management,low
+T00339,please update the email address on my profile kindly check.,account_management,low
+T00340,page shows blank screen after the latest update,technical_issue,low
+T00341,"thanks. my order #76265 has not been delivreed hello,",delivery,medium
+T00342,"hi team, unable to sign in from the mobile app, error code 401 thanks.",login_access,medium
+T00343,"thanks. critical - change the phone number linked to my account hi team,",login_access,high
+T00344,"please help. wrong item delivered, I ordered something else please help.",delivery,low
+T00345,"hi team, asap - page shows blank screen after the latest update please help.",technical_issue,high
+T00346,"thanks. page shows blank screen after the latest update hello,",technical_issue,low
+T00347,asap - page shows blank screen fater the latest update please help.,technical_issue,high
+T00348,kindly check. urgent - my order #75382 has not been delivered again thanks.,delivery,high
+T00349,kindly check. production is down - courier did not come for pickup please help.,delivery,high
+T00350,"thanks. can I change the delivery address for order #54993 hello,",delivery,medium
+T00351,sync between mobile and web is broken for the last 3 days please help.,technical_issue,medium
+T00352,kindly check. how do I change my billing address on the invoice kindly check.,billing,low
+T00353,"hi team, delivery is dleayed for order #13312",delivery,low
+T00354,"hi team, extra GST added on my last bill #36738 please help.",billing,medium
+T00355,courier did not come for pickup please help.,delivery,medium
+T00356,"hello, please update my company name in the profile kindly check.",account_management,medium
+T00357,"hello, my cadr was declined while upgrading the plan",billing,medium
+T00358,"hi team, I want to delete my account permanently please help.",technical_issue,medium
+T00359,please help. my order #19552 has not been delivered again kindly check.,delivery,medium
+T00360,"hello, tracking shows delivered but I did not receive the package",delivery,medium
+T00361,"thanks. wrong item delivered, I ordered something else hello,",delivery,medium
+T00362,OTP is expired every time I try to loign please help.,login_access,medium
+T00363,"hi team, please update the email address on my profile hello,",account_management,medium
+T00364,"critical - password reset link is not working hi team,",login_access,high
+T00365,"kindly check. immediately - how do I downgrade my plan to the basic tier hi team,",account_management,high
+T00366,"thank.s export to excel is not working, session expired",technical_issue,low
+T00367,please help. my order #47989 has not been delivered today morning kindly chekc.,delivery,medium
+T00368,kindly check. two factor code never arrives on my phone since last week please help.,login_access,medium
+T00369,thanks. the app crashes when I open the reports page since yesterday kindly check.,technical_issue,high
+T00370,"hello, my card was declined while upgrading the plan hello,",billing,medium
+T00371,please hlep. courier did not come for pickup since last week,delivery,low
+T00372,"hi team, getting error 500 when I upload a file hello,",technical_issue,high
+T00373,please help. can I change the delivery address for order #84128 thanks.,delivery,medium
+T00374,please help. I want to delete my account permanently please help.,account_management,low
+T00375,"sso login redirects back to the login page for the last 3 days hi team,",login_access,low
+T00376,kindly check. sso login redirects back to the login page since last week kindly check.,login_access,low
+T00377,thanks. extra GST added on my last bill #75683 please help.,billing,medium
+T00378,kindly check. production is down - can I change the delivery address for order #68487,delivery,high
+T00379,"hello, immediately - I want to delete my account permanently hi team,",account_management,high
+T00380,"please help. export to excel is not working, session expired hi team,",technical_issue,medium
+T00381,"hi team, page shows blank screen after the latest update kindly check.",technical_issue,low
+T00382,"thanks. asap - I want to delete my account permanently hello,",account_management,high
+T00383,"hi team, dashboard is very slow and keeps loading for the last 3 days",technical_issue,low
+T00384,"hi team, critical - how do I downgrade my plna to the basic tier hello,",account_management,high
+T00385,kindly check. my order #43850 has not been delivered since yesterday thanks.,technical_issue,medium
+T00386,"kindly check. critical - password reset link is not working since last week hello,",login_access,high
+T00387,"hi team, how do I change my billing address on the invoice hello,",delivery,medium
+T00388,kindly check. how do I change my billing address on the invoice kindly check.,billing,medium
+T00389,"hi team, wrong item delivered, I ordered something else",delivery,medium
+T00390,"hello, I want to delete my account permanently hi team,",account_management,medium
+T00391,asap - I was charged twice for my subscription since last week please help.,billing,high
+T00392,please help. how do I downgrade my plan to the basic tier,account_management,low
+T00393,kindly check. received a damaged product in order #43263 please help.,delivery,medium
+T00394,please help. critical - OTP is expired every time I try to login kindly check.,login_access,high
+T00395,thanks. password reset link is not working kindly check.,login_access,medium
+T00396,"kindly check. unable to sign in from the mobile app, invalid credentials please help.",login_access,medium
+T00397,kindly check. my card was declined while upgrading the plna please help.,billing,medium
+T00398,"hi team, asap - my card was declined while upgrading the plan please help.",billing,high
+T00399,kindly check. change the phone number linked to my account please help.,account_management,low
+T00400,"kindly check. API returns timeout error for #69606 hi team,",technical_issue,medium
+T00401,"kindly check. unable to sign in from the mobile app, something went wrong kindly check.",login_access,medium
+T00402,"kindly check. please update my company name in the profile hi team,",account_management,low
+T00403,"hi team, my card was declined while upgrading the plan",billing,medium
+T00404,"please help. production is down - the app crashes when I open the reports page again hello,",technical_issue,high
+T00405,"hello, asap - payment failed but money was debited from my bank for the last 3 days kindly check.",billing,high
+T00406,"thanks. I can't log in to my account, it says session expired please help.",login_access,medium
+T00407,"hello, courier did not come for pickup again kinldy check.",delivery,medium
+T00408,delivery is delayed for order #69925 kindly check.,billing,medium
+T00409,"hello, need to transfer account ownership to my manager kindly check.",account_management,low
+T00410,please help. getting error 500 when I upload a file please help.,technical_issue,high
+T00411,"hello, how do I change my billing address on the invoice kindly check.",billing,medium
+T00412,kindly check. production is down - payment failed but money was debited from my bank for the last 3 days,billing,high
+T00413,thanks. immediately - page shows blnak screen after the latest update,technical_issue,high
+T00414,"hello, production is down - wrong item delivered, I ordered something else kindly check.",delivery,high
+T00415,extra GST added on my last bill #98236 thanks.,billing,medium
+T00416,kindly check. extra GST added on my last bill #65288 thanks.,billing,medium
+T00417,"thanks. invoice amount is wrong, please check bill #45058 please help.",billing,low
+T00418,"hello, wrong item delivered, I ordered something else",delivery,medium
+T00419,"kindly check. critical - password reset likn is not working again hi team,",login_access,high
+T00420,"thanks. I can't log in to my account, it says something went wrong please help.",login_access,low
+T00421,please help. need a refund for order #96972 thanks.,billing,low
+T00422,received a damaged product in order #87441,delivery,medium
+T00423,please help. delivery is delayed for order #21738 thanks.,billing,medium
+T00424,thanks. getting error 500 when I upolad a file please help.,technical_issue,high
+T00425,"hello, unable to sign in from the mobile app, something went wrong hello,",login_access,medium
+T00426,"kindly check. invoice amount is wrong, please check bill #77713",billing,medium
+T00427,"export to excel is not working, error code 401 thanks.",technical_issue,medium
+T00428,"please help. urgent - invoice amount is rwong, please check bill #80119 please help.",billing,high
+T00429,thanks. I was charged twice for my subscription for the last 3 days please help.,billing,low
+T00430,"hello, I was charged twice for my subscription again please help.",billing,low
+T00431,"hi team, payment failed but money was debited from my bank for the last 3 days kindly check.",billing,high
+T00432,how do I downgrade my plan to the basic tier kindly check.,account_management,low
+T00433,"please help. critical - invocie amount is wrong, please check bill #24801 hi team,",billing,high
+T00434,"hello, urgent - I was charged twice for my subscription since last week hello,",billing,high
+T00435,"hi team, production is down - API returns timeout error for #94485 hello,",technical_issue,high
+T00436,plesae help. courier did not come for pickup again,delivery,low
+T00437,can I change the delivery address for order #81253 thanks.,delivery,low
+T00438,please help. tracking shows delivered but I did not receive the package kindly check.,delivery,medium
+T00439,urgent - how do I downgrade my plan to the basic tier kindly check.,account_management,high
+T00440,"please help. please update my company name in the profile hi team,",account_management,low
+T00441,kindly check. urgent - need a refund for order #73618,billing,high
+T00442,"hi team, wrong item delivered, I ordered something else hi team,",delivery,medium
+T00443,"hi team, two factor code never arrives on my phone today morning kindly check.",login_access,medium
+T00444,kindly check. the app crashes when I open the reports page since last week thanks.,technical_issue,high
+T00445,kindly check. can I change the delivery address for order #23829 please help.,delivery,low
+T00446,"hello, password reset link is not working since last week kindly check.",login_access,medium
+T00447,page shows blank screen after the latest update please help.,technical_issue,medium
+T00448,"hi team, can I chaneg the delivery address for order #68654",delivery,medium
+T00449,kindly check. immediately - the app crashes when I open the reports page for the last 3 days kindly check.,technical_issue,high
+T00450,"kindly check. immediately - I was charged twice for my subscription again hello,",billing,high
+T00451,"thanks. unable to sign in from the mobile app, session expired hello,",login_access,low
+T00452,"please help. unable to sign in from the mobile app, something went wrong please help.",login_access,medium
+T00453,"thanks. sso login redirects back to the login page hi team,",login_access,medium
+T00454,"thanks. invoice amount is wrong, please check bill #98294 thanks.",billing,medium
+T00455,"production is down - I want to delete my account permanently hi team,",account_management,high
+T00456,"hello, need to transfer account ownership to my manager thanks.",account_management,low
+T00457,"kindly check. tracking shows delivered but I did not receive the package hi team,",delivery,medium
+T00458,tahnks. getting error 500 when I upload a file kindly check.,technical_issue,high
+T00459,"hello, dashboard is very slow and keeps loading since yesterday please ehlp.",technical_issue,medium
+T00460,"dashboard is very slow and keeps loading for the last 3 days hello,",technical_issue,medium
+T00461,"please help. production is down - my order #47226 has not been delivered for the last 3 days hi team,",delivery,high
+T00462,"hello, critical - two factor code never arrives on my phone thanks.",login_access,high
+T00463,"kindly check. export to excel is not working, invalid credentials",technical_issue,low
+T00464,change the phone number linked to my account please help.,account_management,medium
+T00465,"hello, OTP is expired every time I try to login hello,",login_access,medium
+T00466,kindly check. immediately - need to transfer account ownership to my manager please help.,account_management,high
+T00467,"thanks. how do I change my billing address on the invoice hello,",billing,medium
+T00468,"please help. unable to sign in from the mobile app, invalid credentials thanks.",login_access,medium
+T00469,kindly check. production is down - dashboard is very slow and keeps loading since yesterday please help.,technical_issue,high
+T00470,"hello, critical - tracking shows delivered but I did not receive the package kindly check.",delivery,high
+T00471,"hi team, asap - dashboard is very slow and keeps loading again thanks.",account_management,high
+T00472,thanks. how can I add a new user to my team account kindly check.,account_management,low
+T00473,payment failed but money was debited from my bank since yesterday kindly check.,billing,high
+T00474,"hello, unable to sign in from the mobile app, invalid credentials kindly check.",delivery,low
+T00475,please help. courier did not come for pickup for the last 3 days please help.,delivery,medium
+T00476,"hi team, OTP is expired every time I try to login hello,",login_access,low
+T00477,"production is down - payment failed but money was debited from my bank today morning hello,",billing,high
+T00478,critical - sync between mobile and web is broken please help.,technical_issue,high
+T00479,"please help. wrong item delivered, I ordered something else kindly check.",delivery,low
+T00480,thanks. need a refund for order #50569 please help.,billing,medium
+T00481,"kindly check. I was charged twice for my subscription since yesterday hi team,",billing,medium
+T00482,"hello, change the phone number linked to my account kindly check.",account_management,low
+T00483,"hello, I was charged twice for my subscription for the last 3 days hi team,",billing,low
+T00484,"kindly check. I can't log in to my account, it says invalid credentials",login_access,medium
+T00485,"thanks. payment failed but money was debited from my bank since yesterday hi team,",billing,high
+T00486,thanks. my account got locked after 3 wrong attempts kindly check.,login_access,medium
+T00487,please help. can I change the delivery address for order #65974 please help.,delivery,low
+T00488,"kindly check. how do I change my billing address on the invoice hello,",login_access,low
+T00489,"thanks. how do I downgrade my plan to the basic tier hi team,",account_management,low
+T00490,please help. OTP is expired every time I try to login please help.,account_management,medium
+T00491,"export to excel is not working, invalid credentials thanks.",technical_issue,low
+T00492,thanks. how can I add a new user to my team account,account_management,low
+T00493,"please help. asap - page shows blank screen after the latest update hi team,",technical_issue,high
+T00494,please help. courier did not come for pickup since last week,delivery,low
+T00495,"hello, immediately - two factor code never arrives on my phone today morning hi team,",technical_issue,high
+T00496,thanks. two factor code never arrives on my phone again,login_access,medium
+T00497,"kindly chec.k sso login redirects back to the login page for the last 3 days hi team,",login_access,low
+T00498,"please help. I can't log in to my account, it says something went wrong hello,",login_access,medium
+T00499,kindly check. production is down - my account got locked after 5 wrong attempts kindly check.,login_access,high
+T00500,please help. production is down - dashboard is very slow and keeps loading since last week kindly check.,technical_issue,high
+T00501,"hello, critical - how do I downgrade my plan to the basic tier",account_management,high
+T00502,need to transfer account ownership to my manaegr kindly check.,account_management,low
+T00503,"hello, asap - please update the email address on my profile kindly check.",account_management,high
+T00504,"hi team, critical - my card was declined while upgrading the plan please help.",billing,high
+T00505,please help. urgent - API returns timeout error for #76577 kindly check.,technical_issue,high
+T00506,"kindly check. received a damaged product in order #41270 hello,",delivery,medium
+T00507,"hello, received a damaged product in order #81372",delivery,low
+T00508,"hi team, critical - please update the email address on my profile kindly chec.k",account_management,high
+T00509,kindly check. asap - I want to delete my account permanently,account_management,high
+T00510,please help. immediately - payment failed but money was debited from my bank again kindly check.,billing,high
+T00511,"thanks. how do I downgrade my plan to the basic tier hello,",account_management,low
+T00512,"thanks. production is down - I can't log in to my account, it says something went wrong",login_access,high
+T00513,thanks. production is down - change the phone number linked to my account please help.,account_management,high
+T00514,thanks. need a refund for order #28873,billing,low
+T00515,thanks. production is down - please update my company name in the profile kindly check.,account_management,high
+T00516,"need a refund for order #85751 hello,",billing,medium
+T00517,"critical - delivery is delayed for order #58310 hi team,",delivery,high
+T00518,"export to excel is not working, invalid credentials",technical_issue,medium
+T00519,thanks. delivery is delayed for order #71455 kindly check.,delivery,medium
+T00520,getting error 500 when I upload a file thanks.,technical_issue,high
+T00521,please help. urgent - API returns timeout error for #20814 please help.,technical_issue,high
+T00522,the app crashes when I open the reports page since last week thanks.,technical_issue,high
+T00523,"hello, payment failed but money was debited from my bank since last week kindly check.",billing,high
+T00524,"please update my company name in the profile hello,",account_management,medium
+T00525,please help. API returns timeout error for #70819 thanks.,technical_issue,low
+T00526,"thanks. how do I downgrade my plan to the basic tier hi team,",account_management,medium
+T00527,page shows blank screen after the latest update please help.,technical_issue,medium
+T00528,"hello, received a damaged product in order #98065 kindly check.",delivery,medium
+T00529,urgent - my order #63903 has not been delivered since yesterday thanks.,delivery,high
+T00530,"dashboard is very slow and keeps loading since yesterday hello,",technical_issue,medium
+T00531,"please help. I can't log in to my account, it says error code 401 please help.",login_access,low
+T00532,"please help. urgent - API returns timeout error for #43729 hi team,",technical_issue,high
+T00533,"hello, my account got locked after 6 wrong attempts kindly check.",login_access,medium
+T00534,"hi team, courier did not come for pickup for the last 3 days hi team,",delivery,low
+T00535,"please help. two factor code never arrives on my phone hello,",login_access,low
+T00536,"hi team, can I change the delivery address for order #62941 kindly check.",delivery,medium
+T00537,please help. urgent - please update the email address on my profile kindly check.,account_management,high
+T00538,thanks. please update my company name in the profile,account_management,medium
+T00539,"hi team, asap - export to excel is not working, invalid credentials",technical_issue,high
+T00540,please hlep. urgent - please update the email address on my profile,account_management,high
+T00541,thanks. asap - received a damaged product in order 1#9441,delivery,high
+T00542,"hi team, I was charged twice for my subscription thanks.",billing,low
+T00543,"thanks. I can't log in to my account, it says session expired please help.",login_access,low
+T00544,"please help. the app crashes when I open the reports page today morning hi team,",technical_issue,high
+T00545,"hi team, production is down - my card was declined while upgrading the plna hello,",billing,high
+T00546,urgent - I was charged twice for my subscription since yesterday,billing,high
+T00547,thanks. how do I downgrade my plan to the basic tier thanks.,account_management,low
+T00548,please help. tracking shows delivered but I did not receive the package please help.,delivery,medium
+T00549,"my order #70845 has not been delivered since last week hello,",delivery,medium
+T00550,"please help. change the phone number linked to my account hello,",account_management,low
+T00551,thanks. urgent - plesae update the email address on my profile kindly check.,account_management,high
+T00552,"please help. export to excel is not working, error code 401 helol,",technical_issue,low
+T00553,"hello, I was charged twice for my subscription since last week hello,",billing,medium
+T00554,"hi team, asap - payment failed but money was debited from my bank",billing,high
+T00555,"hello, sso login redirects back to the login page again please help.",login_access,low
+T00556,"hello, tracking shows delivered but I did not receive the package kindly check.",account_management,medium
+T00557,"kindly check. need a refund for order #87564 hi team,",billing,medium
+T00558,"my order #72818 has not been delivered since last week hi team,",delivery,medium
+T00559,"OTP is expired every time I try to login hi tema,",login_access,medium
+T00560,"thanks. can I change the delivery address for order #28169 hello,",delivery,medium
+T00561,please help. critical - sso login redirects back to the login page again,login_access,high
+T00562,extra GST added on my last bill #17184 please help.,billing,medium
+T00563,"hi team, my order #94957 has not been delivered today morning kindly check.",delivery,medium
+T00564,"how do I change my billing address on the invoice hello,",billing,low
+T00565,thanks. page shows blank screen after the latest update thanks.,technical_issue,low
+T00566,"hi team, can I change the delivery address for order #98251 hello,",delivery,medium
+T00567,"thanks. asap - invoice amount is wrong, please check bill #46168 hello,",billing,high
+T00568,thanks. my account got locked after 4 wrong attempts,login_access,medium
+T00569,please help. extra GST added on my last bill #95951 thanks.,billing,medium
+T00570,"hello, immediately - change the phone number linked to my account thanks.",account_management,high
+T00571,"hello, password reset link is not working today morning",login_access,medium
+T00572,thanks. need a refund for order #51500 please help.,billing,high
+T00573,"hello, OTP is expired every time I try to login kindly check.",login_access,low
+T00574,kindly check. production is down - please update my company name in the profile please help.,account_management,high
+T00575,API returns timeout error for #54392 thanks.,technical_issue,medium
+T00576,"please help. the app crashes when I open the reports page since last week hi team,",technical_issue,high
+T00577,thanks. tracking shows delivered but I did not receive the package,delivery,medium
+T00578,"hello, payment failed but money was debited from my bank since last week",billing,high
+T00579,"kindly check. the app crashes when I open the reports page today morning hi team,",technical_issue,high
+T00580,"thanks. please update my company name in the profile hello,",account_management,low
+T00581,"thanks. immediately - export to excel is not working, something went wrong hello,",technical_issue,high
+T00582,please help. need a refund for order #82596 kindly check.,billing,medium
+T00583,sso login redirects back to the login page for the lsat 3 days thanks.,login_access,medium
+T00584,please help. I was charged twice for my subscription today morning kindly check.,billing,medium
+T00585,"hello, urgent - how do I downgrade my plan to the basic tier please help.",account_management,high
+T00586,"please help. dashboard is very slow and keeps loading today morning hi team,",technical_issue,medium
+T00587,please help. tracking shows delivered but I did not receive the package,delivery,medium
+T00588,please help. the app crashes when I open the reports page for the last 3 days thanks.,technical_issue,high
+T00589,kindly check. I was charged twice for my subscription for the last 3 days kindly check.,billing,low
+T00590,"hi team, asap - can I change the delivery address for order #20013 thanks.",delivery,high
+T00591,"hi team, extra GST added on my last bill #32571",billing,medium
+T00592,thanks. urgent - my card was declined while upgrading the plan,billing,high
+T00593,"kindly check. production is down - sso login redirects back to the login page again hi team,",login_access,high
+T00594,"kindly check. I can't log in to my account, it says something went wrong hello,",login_access,medium
+T00595,"hello, I can't log in to my account, it says error code 401 kindly check.",login_access,medium
+T00596,"hello, I can't log in to my account, it says invalid cerdentials kindly check.",login_access,low
+T00597,thanks. I want to delete my account permanently thanks.,account_management,low
+T00598,the app crashes when I open the reports page since yesterday please help.,technical_issue,high
+T00599,"please help. export to excel is not working, invalid credentials",technical_issue,medium
+T00600,"please help. API returns timeout error for 7#2347 hello,",technical_issue,medium
+T00601,"I can't log in to my account, it says error code 401 hello,",login_access,medium
+T00602,kindly check. please update the email address on my profile kindly check.,account_management,medium
+T00603,"hello, I want to deltee my account permanently thanks.",account_management,low
+T00604,"hi team, I was charged twice for my subscription hello,",billing,medium
+T00605,"thanks. critical - wrong item delivered, I ordered something else kindly check.",delivery,high
+T00606,"please help. wrong item delivered, I ordered something else thanks.",delivery,medium
+T00607,thanks. sync between mobile and web is broken again thanks.,technical_issue,medium
+T00608,thanks. immediately - can I change the delivery address for order #76412 kindly check.,delivery,high
+T00609,"hello, API returns timeout error for #13689 please help.",account_management,low
+T00610,"please update the email address on my profile hello,",account_management,low
+T00611,"hi team, immediately - sso login redirects back to the login page since yesterday thanks.",login_access,high
+T00612,thanks. immediately - received a damaged product in order #87068 kindly check.,delivery,high
+T00613,please update the email adrdess on my profile please help.,account_management,medium
+T00614,kindly check. sso login redirects back to the login page today morning thanks.,login_access,medium
+T00615,thanks. my order #84242 has not been delivered today morning thanks.,delivery,low
+T00616,please help. page shows blank screen after the latest update kindly check.,technical_issue,medium
+T00617,OTP is expired every time I try to login thanks.,login_access,medium
+T00618,"hello, need to transfer account ownership to my manager hello,",account_management,medium
+T00619,please help. I wnat to delete my account permanently,account_management,low
+T00620,thanks. password reset link is not working again,login_access,medium
+T00621,my account got locked after 4 wrong attempts thanks.,login_access,medium
+T00622,"hi team, page shows blank screen after the latest update thanks.",technical_issue,low
+T00623,"hello, unable to sign in from the mobile app, invalid credentials kindly chcek.",login_access,medium
+T00624,please help. asap - please update my company name in the profile thanks.,account_management,high
+T00625,thanks. two factor code never arrives on my phone,login_access,medium
+T00626,"hi team, production is down - invoice amount is wrong, please check bill #50392",billing,high
+T00627,"thanks. asap - invoice amount is wrnog, please check bill #99816 thanks.",billing,high
+T00628,"invoice amount is wrong, please check bill #92752 thanks.",billing,medium
+T00629,change the phone number linked to my account please help.,account_management,low
+T00630,"hello, can I change the delivery address for order #16828",billing,medium
+T00631,"getting error 500 when I upload a file hello,",technical_issue,high
+T00632,"please help. production is down - export to excel is not working, session exipred please help.",technical_issue,high
+T00633,"please update my company name in the profile hello,",account_management,medium
+T00634,"hi team, I was charged twice for my subscription isnce last week please help.",billing,medium
+T00635,please help. immediately - please update my company name in the profile,account_management,high
+T00636,"hi team, asap - how do I change my billing address on the invoice please help.",billing,high
+T00637,please help. asap - how can I add a new user to my team account,account_management,high
+T00638,"hi team, urgent - how do I downgrade my plan to the basic tier please help.",account_management,high
+T00639,please help. page shows blank screen after the latest update thanks.,technical_issue,medium
+T00640,"please help. unable to sign in from the mobile app, error code 401 thanks.",login_access,low
+T00641,please help. the app crashes when I open the reports page since yesterday,technical_issue,high
+T00642,please help. page shows blank screen after the latest update,technical_issue,low
+T00643,"please help. critical - please update the email address on my profile hello,",account_management,high
+T00644,"please udpate the email address on my profile hello,",account_management,medium
+T00645,"hi team, my card was declined while upgrading the plan kindly check.",billing,medium
+T00646,thanks. urgent - extra GST added on my last bill #53077 please help.,billing,high
+T00647,dashboard is very slow and keeps loading since yesterday please help.,technical_issue,medium
+T00648,received a damaged product in order #37704 please help.,delivery,medium
+T00649,"hi team, critical - received a damaged product in order #33332 hi team,",delivery,high
+T00650,I want to delete my account permanently please help.,account_management,low
+T00651,thanks. sso login redirects back to the login page since last week thanks.,login_access,medium
+T00652,"hi team, please update my company name in the profile hi team,",account_management,medium
+T00653,"please help. critical - payment failed but money was debited from my bank today morning hello,",billing,high
+T00654,"kindly check. API returns timeout error for #48729 hi team,",technical_issue,medium
+T00655,"hi team, please update the email address on my profile kindly chekc.",account_management,low
+T00656,thanks. please update the email address on my profile,account_management,medium
+T00657,"hi team, production is down - need a refund for order #98265 hi team,",delivery,high
+T00658,kindly check. how do I downgrade my plan to the basic tier please help.,account_management,medium
+T00659,"urgent - the app crashes when I open the reports page for the last 3 days hello,",technical_issue,high
+T00660,"thanks. my card was declined while upgrading the plan hello,",billing,medium
+T00661,"kindly check. my card was declined while upgrading the plan hello,",billing,medium
+T00662,my account got locked after 6 wrong attempts kindly check.,login_access,medium
+T00663,"kindly check. change the phone number linked to my account hi team,",account_management,low
+T00664,"hi team, change the phone number linked to my account hello,",account_management,low
+T00665,how do I change my billing address on the invoice,billing,low
+T00666,urgent - change the phone number linked to my account thanks.,account_management,high
+T00667,"hi team, urgent - please update the email address on my profile please help.",account_management,high
+T00668,"hi team, asap - need a refund for order #66442 kindly check.",billing,high
+T00669,kindly check. API returns timeout error for #29815 kindly check.,technical_issue,low
+T00670,"hi taem, please update my company name in the profile kindly check.",account_management,low
+T00671,"hi team, dashboard is very slow and keeps loading hello,",technical_issue,medium
+T00672,"kindly check. payment failed but monye was debited from my bank since yesterday hello,",billing,high
+T00673,thanks. need a refund for order #66206 thanks.,billing,medium
+T00674,"thanks. two factor code never arrives on my phone since yesterday hello,",technical_issue,medium
+T00675,please help. my order #99243 has not been delivered again,technical_issue,low
+T00676,"kindly check. wrong item delivered, I ordered something else kindly check.",delivery,medium
+T00677,thanks. please update my company name in the profile,account_management,medium
+T00678,"delivery is delayed for order #78332 hell,o",delivery,medium
+T00679,please help. sync between mobile and web is broken since last week,technical_issue,medium
+T00680,"hello, two factor code never arrives on my phone since last week",login_access,medium
+T00681,courier did not come for pickup today morning kindly check.,delivery,low
+T00682,"hello, I was charged twice for my subscription since last week",billing,medium
+T00683,kindly check. how can I add a new user to my team account thanks.,account_management,low
+T00684,thanks. page shows blank screen after the latest update,technical_issue,low
+T00685,"hi team, payment failed but money was debited from my bank for the last 3 days",billing,high
+T00686,"hi team, unable to sign in from the mobile app, session expired kindly check.",login_access,medium
+T00687,"please help. export to excel is not working, invalid credentials please help.",technical_issue,low
+T00688,"please help. unable to sign in from the mobile app, something went wrong kindly check.",login_access,medium
+T00689,"hello, tracking shows delivered but I did not receive the package",delivery,low
+T00690,critical - change the phone number linked to my account please help.,account_management,high
+T00691,"hello, unable to sign in from the mobile app, something went wrong kindly check.",login_access,low
+T00692,"kindly check. tracking shows delivered but I did not receive the package hello,",delivery,medium
+T00693,"thanks. received a damaged product in order #62664 hi team,",technical_issue,medium
+T00694,"hello, asap - I want to delete my account permanently please help.",account_management,high
+T00695,please help. urgnet - how do I downgrade my plan to the basic tier thanks.,account_management,medium
+T00696,"kindly check. I can't log in to my account, it says error code 401 thanks.",login_access,medium
+T00697,"hi team, received a damaged product in order #63411 please help.",delivery,medium
+T00698,"hello, production is down - can I change the delivery address for order #68455 hello,",delivery,high
+T00699,kindly check. critical - how do I change my billing address on the invoice please help.,billing,high
+T00700,please help. two factor code never arrives on my phone since last week,login_access,low
+T00701,"hello, my card was declined while upgrading the plan",billing,medium
+T00702,"wrong item delivered, I ordered something else thanks.",delivery,medium
+T00703,knidly check. payment failed but money was debited from my bank since yesterday thanks.,billing,high
+T00704,"kindly check. please update my company name in the profile hi team,",account_management,medium
+T00705,"hi team, urgent - my account got locked after 5 wrong attempts thanks.",login_access,high
+T00706,production is down - password reset link is not working today morning please help.,login_access,high
+T00707,asap - I want to delete my account permanently thanks.,account_management,high
+T00708,"how can I add a new user to my etam account hi team,",account_management,medium
+T00709,"thanks. dashboard is very slow and keeps loading hi team,",technical_issue,medium
+T00710,thanks. production is down - sso login redirects back to the login page again thanks.,login_access,high
+T00711,"please help. asap - I was charged twice for my subscription again hi team,",billing,high
+T00712,"hi team, immediately - my card was declined while upgrading the plan",delivery,high
+T00713,"please help. unable to sign in from the mobile app, something went wrong hi team,",login_access,medium
+T00714,"hi team, urgent - sso login redirects back to the login page since yesterday thanks.",login_access,high
+T00715,sso login redirects back to the login page since yesterday htanks.,login_access,medium
+T00716,change the phone number linked to my account kindly check.,account_management,low
+T00717,"kindyl check. wrong item delivered, I ordered something else hello,",delivery,low
+T00718,how do I change my billing address on the invoice kindly check.,billing,medium
+T00719,please help. password reset link is not working since last week please help.,login_access,medium
+T00720,I watn to delete my account permanently,account_management,medium
+T00721,"hi team, two factor code never arrives on my phone for the last 3 days plesae help.",login_access,medium
+T00722,"hi team, wrong item delivered, I ordered something else thanks.",delivery,low
+T00723,"hello, OTP is expired every time I try to login thanks.",login_access,low
+T00724,"hi team, immediately - how can I add a new user to my team account kindly check.",account_management,high
+T00725,"hello, asap - courier did not come for pickup since yesterday please help.",delivery,high
+T00726,"hi team, tracking shows delivered but I did not receive the package hi team,",delivery,medium
+T00727,please help. my account got locked after 6 wrogn attempts,login_access,low
+T00728,thanks. need a refund for order #59054,billing,medium
+T00729,"hello, immediately - extra GST added on my last bill #42397 kindly check.",billing,high
+T00730,my card was declined while upgrading the plan kindly check.,billing,medium
+T00731,thanks. page shows blank screen after the latest update,billing,medium
+T00732,thanks. payment failed but money was debited from my bank again kindly check.,billing,high
+T00733,"kindly check. password reset link is not working today morning hi team,",login_access,medium
+T00734,"hi team, change the phone number linked to my account hello,",account_management,low
+T00735,"hi team, immediately - my account got locked after 4 wrong attempts kindly check.",login_access,high
+T00736,"hello, getting error 500 when I upload a file",technical_issue,high
+T00737,kindly check. sso login redirects back to the login page tdoay morning,login_access,low
+T00738,"hi team, payment failed but money was debited from my bank since last week please help.",billing,high
+T00739,please help. asap - how can I add a new user to my team account,account_management,high
+T00740,getting error 500 when I upload a file kindly check.,technical_issue,high
+T00741,kindly check. courier did not come for pickup for the last 3 days kindly check.,delivery,medium
+T00742,thanks. please update the email address on my profile,account_management,low
+T00743,thanks. urgent - tracking shows delivered but I did not receive the package please help.,delivery,high
+T00744,thanks. imemdiately - my order #77964 has not been delivered since yesterday thanks.,delivery,medium
+T00745,two factor code never arrives on my phone for the last 3 days,login_access,medium
+T00746,"thanks. tracking shows delivered but I did not receive the package hi team,",delivery,medium
+T00747,please help. urgent - page shows blank screen after the latest update,technical_issue,high
+T00748,"export to excel is not working, error code 401 thanks.",technical_issue,low
+T00749,"hello, my order #41417 has not been delivered please help.",delivery,medium
+T00750,"hi team, immediately - OTP is expired every time I try to login hi team,",login_access,high
+T00751,"hi team, urgent - change the phone number linked to my account",account_management,high
+T00752,"urgent - I want to delete my account permanently hello,",account_management,high
+T00753,"hello, immediately - change the phone number linked to my account hello,",account_management,high
+T00754,"urgent - invoice amount is worng, please check bill #32079 please help.",billing,high
+T00755,OTP is expired every time I try to login,login_access,low
+T00756,"hello, export to excel is not working, invalid credentials hello,",technical_issue,medium
+T00757,"hello, please update the email address on my profile hi team,",account_management,medium
+T00758,"I was charged twice for my subscription since last week hello,",billing,low
+T00759,"hi team, please update the email address on my profile thanks.",account_management,low
+T00760,thanks. asap - I was charged twice for my subscription please help.,billing,high
+T00761,OTP is expired every time I try to login,login_access,low
+T00762,"please help. invoice amount is wrong, please check bill #97342 hi team,",billing,medium
+T00763,"hi team, how do I change my billing address on the invoice please help.",billing,medium
+T00764,"hello, critical - I can't log in to my account, it says error code 401",login_access,high
+T00765,"hi team, how do I downgrade my plan to the basic tier kindly check.",account_management,low
+T00766,"password reset link is not working today morning hello,",login_access,medium
+T00767,"hi team, cirtical - need to transfer account ownership to my manager hello,",account_management,low
+T00768,"please help. courier did not come for pickup for the last 3 days hello,",delivery,medium
+T00769,"hi team, critical - invoice amount is wrong, please check bill #93309 please help.",billing,high
+T00770,"thanks. change the phone number linked to my account hi team,",account_management,medium
+T00771,please help. how do I change my billing address on the invoice thanks.,billing,medium
+T00772,how can I add a new user to my team account,account_management,low
+T00773,"kindly check. how do I downgrade my plan to the basic tier hi team,",account_management,low
+T00774,need to transfer account ownership to my manager please help.,account_management,low
+T00775,please help. OTP is expired every time I try to login,login_access,medium
+T00776,"production is down - invoice amount is wrong, please check bill #43330 ehllo,",billing,high
+T00777,please help. critical - change the phone number linked to my account,account_management,high
+T00778,"please help. production is down - need to transfer account ownership to my manager hello,",account_management,high
+T00779,urgent - how do I downgrade my plan to the basic tier thanks.,account_management,high
+T00780,"kindly check. asap - how can I add a new user to my team account hi team,",account_management,high
+T00781,thanks. need a refund for order #35150 thanks.,billing,medium
+T00782,"please help. I was charged twice for my subscription since yesterday hi team,",billing,medium
+T00783,"hi team, I can't log in to my account, it says invalid credentials hi team,",login_access,low
+T00784,please help. courier did not come for pickup again please help.,delivery,medium
+T00785,"hi team, invoice amount is wrong, please check bill #56665 hi team,",billing,medium
+T00786,kindly check. I was charged twice for my subscription since last week,billing,medium
+T00787,I was charged twice for my subscription since yesterday please help.,billing,medium
+T00788,"courier did not come for pickup today morning hi team,",delivery,medium
+T00789,extra GST added on my last bill #21415 kindly check.,billing,medium
+T00790,two factor code never arrives on my phone for the last 3 days,account_management,low
+T00791,"please update my company name in the profile hi team,",account_management,medium
+T00792,please update the email address on my profile,account_management,low
+T00793,"hi team, urgent - courier did not come for pickup for the last 3 days hi team,",delivery,high
+T00794,thanks. my card was declined while upgrading the plan kindly check.,billing,medium
+T00795,"hello, extra GST added on my last bill #57844 kindly check.",billing,medium
+T00796,"thanks. unable to sign in from the mobile app, session expired",login_access,medium
+T00797,"unable to sign in from the mobile app, something went wrong kindly check.",login_access,low
+T00798,"hi team, please update the email address on my profile hello,",account_management,medium
+T00799,please help. I was charged twice for my subscription today morning thanks.,billing,medium
+T00800,"kindly check. my card was declined while upgrading the plan hi team,",billing,low
+T00801,"hello, how do I change my billing address on the invoice hello,",billing,medium
+T00802,thanks. sync between mobile and web is broken,technical_issue,low
+T00803,"hello, how can I add a new user to my team account",account_management,low
+T00804,change the phone number linked to my account,account_management,medium
+T00805,thanks. urgent - I want to delete my account permanently,account_management,high
+T00806,"critical - unable to sign in from the mobile app, session expired",login_access,high
+T00807,"hi team, my account got locked after 4 wrong attempts thanks.",login_access,medium
+T00808,"please update the email address on my prfoile hello,",account_management,low
+T00809,kindly check. urgent - my card was declined while upgrading the plan please help.,billing,high
+T00810,kindly check. how do I downgrade my plan to the basic tier please help.,account_management,low
+T00811,"hi team, pgae shows blank screen after the latest update hello,",technical_issue,low
+T00812,"thanks. production is down - how do I change my billing address on the invoice hi team,",billing,high
+T00813,"payment failed but money was debited from my bank since yesterday hello,",billing,high
+T00814,kindly check. snyc between mobile and web is broken kindly check.,technical_issue,low
+T00815,"unable to sign in from the mobile app, error code 401 kindly check.",login_access,medium
+T00816,"hello, critical - API returns timeout error for #45867 thanks.",technical_issue,high
+T00817,password reset link is not working since last week kindly check.,login_access,medium
+T00818,password reset link is not working again kindly check.,login_access,low
+T00819,kindly check. critical - tracking shows delivered but I did not receive the package,delivery,high
+T00820,thanks. immediately - sync between mobile and web is broken kindly check.,technical_issue,high
+T00821,"please help. can I change the delivery address for order #50063 hi team,",delivery,medium
+T00822,"hi team, password reset link is not working since yesterday thanks.",login_access,low
+T00823,urgent - need to transfer account ownership to my manager thanks.,account_management,high
+T00824,"kindly check. my card was declinde while upgrading the plan hello,",billing,medium
+T00825,please help. two factor code never arrives on my phone again,login_access,medium
+T00826,"thanks. production is down - my account got locked after 5 wrong attempts hello,",login_access,high
+T00827,kindly check. courier did not come for pickup again thanks.,billing,medium
+T00828,"kindly check. production is down - I want to delete my account permanently hello,",account_management,high
+T00829,please help. password reset link is not working for the last 3 days thanks.,login_access,medium
+T00830,"hi team, how do I downgrade my plan to the basic tier please help.",account_management,medium
+T00831,"hello, the app crashes when I open the reports page again",technical_issue,high
+T00832,please help. the app crashes when I open the reports page again thanks.,technical_issue,high
+T00833,"hi team, production is down - how can I add a new user to my team account",account_management,high
+T00834,"hi team, export to excel is not working, invalid credentials thanks.",technical_issue,medium
+T00835,"hello, invoice amount is wrong, please check bill #97337 thanks.",billing,low
+T00836,"hi team, critical - wrong item delivered, I ordered something else please help.",delivery,high
+T00837,please help. please update the email address on my profile,account_management,low
+T00838,please help. immediately - please update the email address on my profile please help.,account_management,high
+T00839,"hello, password reset link is not working since yesterday please help.",login_access,low
+T00840,"urgent - invoice amount is wrong, please check bill #49892 kindly check.",billing,high
+T00841,"hello, sync between mobile and web is broken kindly check.",technical_issue,low
+T00842,"hi team, my order #35287 has not been delivered since last week hi team,",delivery,medium
+T00843,kindly check. critical - please update my company name in the profile,account_management,high
+T00844,kindly check. critical - delivery is delayed for order #67163 kindly check.,delivery,high
+T00845,asap - sync between mobile and web is broken today morning thanks.,technical_issue,high
+T00846,thanks. my order #83727 has not been delivered again kindly check.,delivery,medium
+T00847,kindly check. how do I change my billing address on the invoice please help.,billing,medium
+T00848,"urgent - my order #79935 has not been delivered for the last 3 days hello,",delivery,high
+T00849,"hi team, invoice amount is wrong, please check bill #37521",billing,medium
+T00850,please help. OTP is expired every time I try to login please help.,account_management,medium
+T00851,"kindly check. my card was declined while upgrading the plan hi team,",billing,medium
+T00852,kindly check. API returns timeout error for #52501,technical_issue,low
+T00853,"thanks. asap - my card was declined while upgrading the plan hello,",billing,high
+T00854,"hello, received a damaged product in order #12758 thanks.",delivery,medium
+T00855,"hello, how can I add a new user to my team account",account_management,low
+T00856,"please help. urgent - please update the email address on my profile hello,",account_management,high
+T00857,kindly check. critical - sso login redirects back to the login page since last week thanks.,login_access,high
+T00858,"hi team, how can I add a new user to my team account hi team,",account_management,low
+T00859,"hello, how can I add a new user to my team account please help.",account_management,low
+T00860,"please help. immediately - how do I downgrade my plan to the basic tier hi team,",account_management,high
+T00861,"hello, I can't log in to my account, it says error code 401",login_access,low
+T00862,courier did not come for pickup today morning please help.,delivery,low
+T00863,critical - sso login redirects back to the login page for the last 3 days thanks.,login_access,high
+T00864,"hello, how do I downgrade my plan to the basic tier thanks.",account_management,low
+T00865,thanks. need to transfer account ownership to my manager kindly check.,account_management,low
+T00866,"hello, urgent - please update the email address on my profile hi team,",account_management,high
+T00867,"hello, I was charged twice for my subscription today morning kindly check.",billing,low
+T00868,I was charged twice for my subscription since yesterday thanks.,billing,low
+T00869,"hi team, asap - two factor code never arrives on my phone since yesterday hi team,",login_access,high
+T00870,please help. extra GST added on my last bill #79133 thanks.,billing,medium
+T00871,"kindly check. asap - my account got locked after 3 wrong attempts hello,",login_access,high
+T00872,"hello, need to transfer account ownership to my manager please help.",account_management,low
+T00873,my card was declined while upgrading the plan kindly check.,billing,medium
+T00874,I awnt to delete my account permanently thanks.,account_management,low
+T00875,"kindly check. asap - the app crashes when I open the reports page today morning hi team,",technical_issue,high
+T00876,"kindly check. tracking shows delivered but I did not receive the package hi team,",delivery,low
+T00877,"kindly check. the app crashes when I open the reports page since yesterday hello,",technical_issue,high
+T00878,"hi team, asap - dashboard is very slow and keeps loading today morning kindly check.",technical_issue,high
+T00879,"hi team, my account got locked after 6 wrong attempts",login_access,medium
+T00880,please help. extra GST added on my last bill #68652 please help.,billing,low
+T00881,"thanks. how can I add a new user to my team account hi team,",account_management,low
+T00882,"please help. courier did not come for pickup again hello,",delivery,medium
+T00883,"hi team, I want to delete my account permanently kindly check.",account_management,low
+T00884,please help. please update my company naem in the profile please help.,account_management,low
+T00885,"please help. urgent - unable to isgn in from the mobile app, invalid credentials thanks.",login_access,high
+T00886,"thanks. how do I downgrade my plan to the basic tier hi team,",account_management,low
+T00887,kindly check. immediately - please update my company name in the profile thanks.,account_management,high
+T00888,please help. asap - my account got locked after 4 wrong attempts kindly check.,login_access,high
+T00889,urgent - sso login redirects back to the login page again thanks.,login_access,high
+T00890,password reset link is not working today morning thanks.,login_access,medium
+T00891,"please help. dashboard is very slow and keeps loading since yesterday hello,",technical_issue,medium
+T00892,"kindly check. my card was declined while upgrading the plan hell,o",billing,medium
+T00893,"hi team, the app crashes when I open the reports page again",technical_issue,high
+T00894,"hi team, two factor code never arrives on my phone hi team,",login_access,low
+T00895,"hello, courier did not come for pickup since last week",delivery,medium
+T00896,thanks. my account got locked after 3 wrong attempts thanks.,login_access,medium
+T00897,"hello, courier did not come for pickup since yesterday kindly check.",delivery,medium
+T00898,"hi team, how do I downgrade my plan to the basic tier hi team,",account_management,low
+T00899,"hi team, how do I downgrade my plan to the basic tier",account_management,low
+T00900,please help. need to transfer account ownership to my manager thanks.,account_management,medium
+T00901,please help. please update the email address on my profile please help.,account_management,medium
+T00902,kindly check. immediately - I was charged twice for my subscription since yesterday,billing,high
+T00903,"thanks. received a damaged product in order #35252 hi team,",delivery,medium
+T00904,"hi team, asap - how do I downgrade my plan to the basic tier",account_management,high
+T00905,"hello, immediately - courier did not ocme for pickup hi team,",delivery,high
+T00906,tracking shows delivered but I did not receiev the package,delivery,medium
+T00907,my card was declined while upgrading the plan thanks.,billing,medium
+T00908,"kindly check. my card was declined while upgrading the plan hi team,",billing,medium
+T00909,"hi team, two factor code never arrives on my phone for the last 3 days thanks.",login_access,medium
+T00910,asap - sync between mobile and web is broken for the last 3 days kindly check.,technical_issue,high
+T00911,"pleaes help. my account got locked after 3 wrong attempts hi team,",login_access,medium
+T00912,"hello, need a refund for order #13866 hi team,",billing,low
+T00913,thanks. how can I add a new user to my team account thanks.,account_management,low
+T00914,kindly check. need a refund for order #86499 please help.,billing,low
+T00915,"hello, change the phone number linked to my account kindly check.",account_management,medium
+T00916,kindly check. how can I add a new user to my team account,account_management,low
+T00917,asap - password reset link is not working again please help.,login_access,high
+T00918,"please help. production is down - I can't log in to my account, it says something went wrong hello,",login_access,high
+T00919,"tracking shows delivered but I did not receive the package hi team,",delivery,medium
+T00920,"thanks. I want to delete my account permanently hi team,",account_management,low
+T00921,"please help. how do I change my billing address on the invoice hi team,",billing,low
+T00922,"hi team, I want to delete my account permanently please help.",account_management,low
+T00923,kindly check. how do I downgrade my plan to the basic tier please help.,account_management,low
+T00924,"hello, urgent - change the phone number linked to my account hi team,",account_management,high
+T00925,"kindly check. how can I add a new user to my team account hi team,",account_management,medium
+T00926,"kindly check. I can't log in to my account, it says invalid credentials thanks.",login_access,medium
+T00927,thanks. please update the email address on my profile,account_management,low
+T00928,please help. immediately - received a damaged product in order #73269,delivery,high
+T00929,"hi team, my crad was declined while upgrading the plan hello,",billing,low
+T00930,"my account got locked after 5 wrong attempts hello,",login_access,medium
+T00931,"thanks. immediately - export to excel is not working, session expired hello,",technical_issue,high
+T00932,"hello, can I change the delivery address for order #24047 hi team,",account_management,medium
+T00933,"hello, getting error 500 when I upload a file thanks.",technical_issue,high
+T00934,two factor code nevre arrives on my phone today morning thanks.,login_access,medium
+T00935,"hell,o urgent - received a damaged product in order #94717 hi team,",delivery,high
+T00936,"thanks. unable to sign in from the mobile app, invalid credentials thanks.",login_access,medium
+T00937,"export to excel is not working, error code 401 kindly check.",technical_issue,medium
+T00938,"hi team, received a damaged product in odrer #32312 hello,",delivery,low
+T00939,kindly check. urgent - I want to delete my account permanently please help.,account_management,high
+T00940,kindly check. please update my company name in the profile,account_management,medium
+T00941,please help. extra GST added on my last bill #49924 thanks.,billing,medium
+T00942,please help. I want to delete my account permanently kindly check.,account_management,medium
+T00943,"hello, received a damaged product in order #29385",account_management,medium
+T00944,immediately - dashboard is very slow and keeps loading for the last 3 days,technical_issue,high
+T00945,thanks. tracking shows delivered but I did not receive the package please help.,delivery,medium
+T00946,plesae help. API returns timeout error for #84273 please help.,technical_issue,low
+T00947,"hi team, how do I change my billing address on the invoice please help.",billing,medium
+T00948,"hi team, I can't log in to my account, it says session expired hi team,",login_access,medium
+T00949,"hello, can I change the delivery address for order #28696 thanks.",delivery,medium
+T00950,"hi team, I want to delete my account permanently please help.",account_management,low
+T00951,"please help. how do I downgrade my plan to the basic tier hello,",account_management,low
+T00952,"thanks. page shows blank screen after the laetst update hi team,",technical_issue,medium
+T00953,"thanks. export to excel is not working, something went wrong hi team,",technical_issue,medium
+T00954,"please help. sso login redirects back to the login page since last week hello,",login_access,low
+T00955,"thanks. production is down - sso login redirects bakc to the login page for the last 3 days hi team,",login_access,high
+T00956,"hi team, my order #53425 has not been delivered since last week",delivery,medium
+T00957,please help. asap - how do I change my billing address on the invoice,billing,high
+T00958,"kindly check. asap - sso login redirects back to the login page since last week hi team,",login_access,high
+T00959,please help. urgent - two factor code never arrives on my phone since last week thanks.,login_access,high
+T00960,"thanks. extra GST added on my last bill #96266 hello,",billing,medium
+T00961,"hi team, need a refund for order #48015 kindly check.",billing,medium
+T00962,"hi team, two factor code never arrives on my phone again kindly check.",delivery,medium
+T00963,please help. asap - my account got locked after 6 wrong attempts kindly check.,login_access,high
+T00964,please help. sync between mobile and web is broken since last week,technical_issue,medium
+T00965,"thanks. invoice amount is wrong, please check bill #94559 kindly check.",billing,medium
+T00966,please help. delivery is delayed for order #87182 kindly check.,delivery,medium
+T00967,thanks. need a refund for order #75461 please help.,billing,low
+T00968,"hi team, I was charged twice for my subscription kindly check.",billing,medium
+T00969,please update my company name in the profile thanks.,account_management,medium
+T00970,"hello, need a refund for order #98987",billing,low
+T00971,please help. my order #28423 has not been delivered for the last 3 days thanks.,delivery,low
+T00972,kindly check. received a damaged product in order #75647 kindly check.,delivery,low
+T00973,"please help. please pudate my company name in the profile hi team,",account_management,low
+T00974,"please help. asap - extra GST added on my last bill #56911 hi team,",billing,high
+T00975,"hi team, wrong item delivered, I ordered something else kindly check.",delivery,low
+T00976,"hi team, I can't log in to my account, it says something went wrong hello,",login_access,low
+T00977,thanks. password reset link is not working since yesterday kindly check.,login_access,low
+T00978,"hello, production is down - how can I add a new user to my team account",account_management,high
+T00979,thanks. I was charged twice for my subscription since yesterday,billing,medium
+T00980,"kindly chec.k please update my company name in the profile hello,",account_management,medium
+T00981,"hello, urgent - invoice amount is wrong, please check bill #40413 thanks.",billing,high
+T00982,"thanks. asap - wrong item delivered, I ordered something else hello,",delivery,high
+T00983,"can I change the delivery address for order #89445 hi team,",delivery,medium
+T00984,kindly check. payment failed but money was debited from my bank for the last 3 days please help.,billing,high
+T00985,kindly check. getting error 500 when I upload a file thanks.,technical_issue,high
+T00986,"hello, extra GST added on my last bill #26088 hi team,",billing,medium
+T00987,thanks. please update the email address on my profile please help.,account_management,low
+T00988,"hello, received a damaged product in order #60418 hello,",delivery,medium
+T00989,"kindly check. the app crashes when I open the reports page since yesterday hello,",technical_issue,high
+T00990,received a damaged product in order #24314,delivery,low
+T00991,"hello, need to transfer account ownership to my manager hello,",account_management,low
+T00992,"hi team, the app crashes when I open the reports page since last week kindly check.",technical_issue,high
+T00993,"please help. API returns timeout error for #84506 hello,",login_access,medium
+T00994,"please help. export to excel is not working, error code 401 kindly check.",technical_issue,low
+T00995,"hello, asap - API returns timeout error for #26675 kindly check.",technical_issue,high
+T00996,"hello, password reset link is not working since last week hi team,",login_access,low
+T00997,"hi team, urgent - OTP is expired every time I try to login kindly check.",login_access,high
+T00998,need a refund for order #99262 thanks.,billing,medium
+T00999,please help. getting error 500 hwen I upload a file kindly check.,technical_issue,high
+T01000,how do I change my billing address on the invoice kindly check.,billing,low

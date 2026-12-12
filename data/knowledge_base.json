@@ -1,0 +1,17 @@
+[
+  {"id": "KB01", "category": "login_access", "title": "Reset your password", "body": "Use the 'Forgot password' link on the login page. The reset link is valid for 30 minutes, so request a new one if it has expired."},
+  {"id": "KB02", "category": "login_access", "title": "Account locked after failed logins", "body": "Your account unlocks automatically after 15 minutes. You can also reset your password to unlock it straight away."},
+  {"id": "KB03", "category": "login_access", "title": "Two-factor or OTP code not received", "body": "Check that your phone number is correct in your profile and that you have network signal. Codes expire after 5 minutes; tap 'Resend code' to get a fresh one."},
+  {"id": "KB04", "category": "billing", "title": "Charged twice for a subscription", "body": "Duplicate charges are usually a temporary bank authorisation and drop off within 5 to 7 working days. If both charges settle, our billing team will refund the extra amount."},
+  {"id": "KB05", "category": "billing", "title": "Request a refund", "body": "Refund requests are reviewed by the billing team. Please share your order number and the reason for the refund."},
+  {"id": "KB06", "category": "billing", "title": "Payment failed but amount debited", "body": "If a payment fails after the amount is debited, the bank normally reverses it within 7 working days. Share the transaction reference if it has not come back by then."},
+  {"id": "KB07", "category": "technical_issue", "title": "App crashes or shows a blank screen", "body": "Update the app to the latest version, clear the browser or app cache and sign in again. If it still fails, send us a screenshot and the time it happened."},
+  {"id": "KB08", "category": "technical_issue", "title": "Slow dashboard or timeout errors", "body": "Large date ranges can slow the dashboard. Try a shorter date range. Timeout and 500 errors are logged automatically and our engineers are alerted."},
+  {"id": "KB09", "category": "technical_issue", "title": "Export to Excel not working", "body": "Exports above 50,000 rows are emailed to you instead of downloading. Check your inbox and spam folder."},
+  {"id": "KB10", "category": "account_management", "title": "Update email, phone or company name", "body": "Go to Settings > Profile to change your email, phone number or company name. Email changes need a confirmation link sent to the new address."},
+  {"id": "KB11", "category": "account_management", "title": "Add or remove team users", "body": "Account admins can invite users from Settings > Team. Each invite link is valid for 7 days."},
+  {"id": "KB12", "category": "account_management", "title": "Delete account or change plan", "body": "Plan changes are under Settings > Billing plan. Account deletion is permanent and is handled by the support team after identity verification."},
+  {"id": "KB13", "category": "delivery", "title": "Order not delivered or delayed", "body": "Track your order from My Orders. If it is more than 3 days past the expected date, we will raise a trace with the courier."},
+  {"id": "KB14", "category": "delivery", "title": "Damaged or wrong item received", "body": "Raise a return from My Orders within 7 days and attach photos of the item. A replacement or refund is arranged after the return is approved."},
+  {"id": "KB15", "category": "delivery", "title": "Change delivery address", "body": "The delivery address can be changed until the order is shipped. After shipping, contact the courier using the tracking link."}
+]
